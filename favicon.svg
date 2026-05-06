@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Q favicon">
+  <g fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 44a28 28 0 1 1 0 56a28 28 0 1 1 0-56Z" />
+    <path d="M68 76l14 18" />
+  </g>
+
+  <style>
+    :root { color: #1a1a1a; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f2f2f2; }
+    }
+  </style>
+</svg>
